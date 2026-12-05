@@ -3,6 +3,10 @@ set -e
 
 echo "🚀 Setting up Aegis Guard development environment..."
 
+# Go is pre-installed in Dockerfile
+echo "✅ Go version:"
+go version
+
 # Install gnodev from source
 echo "📦 Installing gnodev..."
 cd /tmp
@@ -13,12 +17,9 @@ go build -o gnodev .
 sudo mv gnodev /usr/local/bin/gnodev
 cd /tmp && rm -rf gno
 
-# Verify installations
-echo "✅ Verifying installations..."
-go version
+# Verify gnodev
+echo "✅ gnodev version:"
 gnodev version
-node --version
-npm --version
 
 # Install UI dependencies
 echo "📦 Installing UI dependencies..."

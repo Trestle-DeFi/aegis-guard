@@ -1,6 +1,8 @@
 {
   "name": "Aegis Guard - Gno.land Development",
-  "image": "mcr.microsoft.com/devcontainers/go:1.26",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
   "features": {
     "ghcr.io/devcontainers/features/node:1": {
       "version": "20"
