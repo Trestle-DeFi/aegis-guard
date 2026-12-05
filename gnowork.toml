@@ -1,0 +1,6 @@
+[workspaces]
+"." = "."
+
+[replace]
+"github.com/Trestle-DeFi/aegis-guard/p/aegis" = "gno/p/aegis"
+"github.com/Trestle-DeFi/aegis-guard/r/trestle/aegis" = "gno/r/aegis"

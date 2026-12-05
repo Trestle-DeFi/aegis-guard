@@ -1,0 +1,4 @@
+module = "github.com/Trestle-DeFi/aegis-guard/r/trestle/aegis"
+
+[dependencies]
+"github.com/Trestle-DeFi/aegis-guard/p/aegis" = { local = "../../../p/aegis" }
