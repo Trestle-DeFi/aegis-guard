@@ -13,9 +13,10 @@ RUN apt-get update && apt-get install -y \
 # Install Go 1.26
 ARG GO_VERSION=1.26.0
 RUN curl -fsSL https://go.dev/dl/go${GO_VERSION}.linux-amd64.tar.gz | tar -C /usr/local -xzf - \
-    && echo "export PATH=\$PATH:/usr/local/go/bin" >> /etc/profile.d/go.sh
+    && ln -s /usr/local/go/bin/go /usr/local/bin/go \
+    && ln -s /usr/local/go/bin/gofmt /usr/local/bin/gofmt
 
-ENV PATH="/usr/local/go/bin:${PATH}"
+ENV PATH="/usr/local/go/bin:/home/vscode/go/bin:${PATH}"
 
 # Verify Go installation
 RUN go version
